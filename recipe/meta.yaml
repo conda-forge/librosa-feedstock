@@ -5,9 +5,6 @@ package:
   name: librosa
   version: {{ version }}
 
-context:
-  python_min: "3.13"
-
 source:
   fn: librosa-{{ version }}.tar.gz
   url: https://files.pythonhosted.org/packages/source/l/librosa/librosa-{{ version }}.tar.gz
